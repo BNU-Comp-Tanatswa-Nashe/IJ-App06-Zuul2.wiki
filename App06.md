@@ -26,9 +26,19 @@ The game prototype must include the following new features:-
 ## Example of Game Requirements
 Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
 ### Item List
-1. Flashlight to be used in the library.
+1. Flashlight 
 2. Pepper spray
-3. Master Key - collected in the supermarket.
+3. Master Key 
+4. Book
+5. Ring
+6. Scissors
+7. None 
+8. Coin
+9. Letter
+10. Cheque
+11. Flower
+12. Law
+
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
