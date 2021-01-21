@@ -53,7 +53,7 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | Does IntelliJ work?  | Open Intellij | IntelliJ should open within 15 seconds | IntelliJ functions | |    
+| 01 | Does IntelliJ work?  | Open Intellij | IntelliJ expected to open within 15 seconds | IntelliJ opens 15 secs in |IntelliJ opens and functions properly|    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
