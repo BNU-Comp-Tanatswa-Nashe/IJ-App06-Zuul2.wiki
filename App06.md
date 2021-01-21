@@ -45,6 +45,7 @@ Out game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 *The student should add a use case diagram summarising the functionality of the game* 
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
+C:\Users\rusik\Documents\VPProjects\App06 Class Diagram .jpg
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
