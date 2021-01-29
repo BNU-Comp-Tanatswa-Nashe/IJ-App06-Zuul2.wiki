@@ -54,8 +54,10 @@ C:\Users\rusik\Documents\VPProjects\App06 Class Diagram .jpg
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | Does IntelliJ work?  | Open IntelliJ | IntelliJ expected to open within 15 seconds | IntelliJ opens 15 secs in |IntelliJ opens and functions as expected|    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 02 | Has the player taken the item "None" | Item "None" | Player must take item "None" | Player took item "None" as expected |Testing functions |    
+| 03 | Coins taken| "Take coin" from room | Take coin from room |  Player collects coin and it increases by 1 | Testing complete
+|  04| Go where? | "Go Pharmacy"| Player should go pharmacy| Player can go pharmacy| Testing complete
+| 05 | Go where? | "Go to town centre"| Player should go to town centre| Player can go town centre| Testing complete
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
