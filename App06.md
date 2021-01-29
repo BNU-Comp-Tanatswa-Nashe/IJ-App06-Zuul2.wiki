@@ -58,6 +58,7 @@ C:\Users\rusik\Documents\VPProjects\App06 Class Diagram .jpg
 | 03 | Coins taken| "Take coin" from room | Take coin from room |  Player collects coin and it increases by 1 | Testing complete
 |  04| Go where? | "Go Pharmacy"| Player should go pharmacy| Player can go pharmacy| Testing complete
 | 05 | Go where? | "Go to town centre"| Player should go to town centre| Player can go town centre| Testing complete
+| 06 | Take item | " Take ring" | Player should take ring from under judge's hammer | Player can take ring| Testing complete
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
