@@ -71,4 +71,8 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+.- The game can be increased with a level each time
+- The game can be time-limited throughout, if the player fails to finish the game in time, the game restarts
+- Different obstacles can be added in the game 
+- Two players can play against each other 
+- Players can earn more lives in the game
